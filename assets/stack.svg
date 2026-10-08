@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600">
+
+<style>
+.bg{fill:#070b16}.card{fill:#0d1424;stroke:#24324d;stroke-width:2}
+.title{font:700 46px Arial,sans-serif;fill:#f5f7fb}
+.sub{font:400 23px Arial,sans-serif;fill:#aab6cc}
+.blue{fill:#247bff}.red{fill:#ff354f}.white{fill:#f5f7fb}
+.mono{font:600 20px 'Courier New',monospace;fill:#9db0ca}
+.chip{fill:#151f33;stroke:#2b3d5d;stroke-width:1.5}
+</style>
+
+
+<rect width="1600" height="600" rx="28" class="bg"/>
+<rect x="28" y="28" width="1544" height="544" rx="24" class="card"/>
+<text x="80" y="105" class="mono">STACK</text>
+<text x="80" y="165" class="title">Technologies I work with</text>
+<text x="80" y="215" class="sub">A practical stack across programming, frontend, databases and tooling.</text>
+<g transform="translate(80 275)">
+  <rect x="0" y="0" width="325" height="58" rx="29" class="chip"/><text x="25" y="37" class="mono">C</text>
+  <rect x="355" y="0" width="325" height="58" rx="29" class="chip"/><text x="380" y="37" class="mono">C++</text>
+  <rect x="710" y="0" width="325" height="58" rx="29" class="chip"/><text x="735" y="37" class="mono">Java</text>
+  <rect x="1065" y="0" width="325" height="58" rx="29" class="chip"/><text x="1090" y="37" class="mono">Python</text>
+
+  <rect x="0" y="82" width="325" height="58" rx="29" class="chip"/><text x="25" y="119" class="mono">HTML</text>
+  <rect x="355" y="82" width="325" height="58" rx="29" class="chip"/><text x="380" y="119" class="mono">CSS</text>
+  <rect x="710" y="82" width="325" height="58" rx="29" class="chip"/><text x="735" y="119" class="mono">JavaScript</text>
+  <rect x="1065" y="82" width="325" height="58" rx="29" class="chip"/><text x="1090" y="119" class="mono">React</text>
+
+  <rect x="0" y="164" width="325" height="58" rx="29" class="chip"/><text x="25" y="201" class="mono">SQL</text>
+  <rect x="355" y="164" width="325" height="58" rx="29" class="chip"/><text x="380" y="201" class="mono" style="font-size:16px">DSA &amp; Problem Solving</text>
+  <rect x="710" y="164" width="325" height="58" rx="29" class="chip"/><text x="735" y="201" class="mono">Git</text>
+  <rect x="1065" y="164" width="325" height="58" rx="29" class="chip"/><text x="1090" y="201" class="mono">GitHub</text>
+</g>
+
+</svg>
