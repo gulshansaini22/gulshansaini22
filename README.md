@@ -1,22 +1,23 @@
 # 💫 About Me:
 
 🔭 I’m currently working on <br>
-Building responsive web applications and improving my skills in Full Stack Web Development using HTML, CSS, JavaScript, and React.js.<br><br>
+Developing web applications and exploring new technologies to build interactive and user-friendly websites using HTML, CSS, JavaScript, and React.js.<br><br>
 
 👯 I’m looking to collaborate on <br>
-Web development projects, real-world applications, and open-source projects to gain practical experience.<br><br>
+Web development projects, innovative ideas, and open-source contributions where I can share knowledge and gain practical experience.<br><br>
 
 🤝 I’m looking for help with <br>
-Advanced React concepts, backend development, REST APIs, and improving my problem-solving skills.<br><br>
+Exploring modern web technologies, improving development practices, and building scalable applications.<br><br>
 
 🌱 I’m currently learning <br>
-JavaScript, React.js, Node.js, Express.js, MongoDB, and Full Stack Web Development.<br><br>
+Full Stack Web Development, advanced JavaScript, React.js, and backend technologies.<br><br>
 
 💬 Ask me about <br>
 C++, Java, Python, HTML, CSS, JavaScript, React.js, MySQL, and Web Development.<br><br>
 
 ⚡ Fun fact <br>
-I’m a Fourth-year CSE student passionate about building web applications and continuously learning new technologies to grow as a Full Stack Developer.<br>
+I’m a Computer Science Engineering student who enjoys turning ideas into real-world applications and exploring how technology can solve everyday problems.<br>
+
 
 
 
